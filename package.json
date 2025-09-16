@@ -1,0 +1,41 @@
+{
+  "name": "q-glb-universal-compressor",
+  "version": "2.0.0",
+  "description": "A Node.js interactive text-based tool for compressing and optimizing GLB files with texture and geometry optimizations, supporting 27 languages (English + 26 others).",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "lint": "eslint .",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "glb",
+    "gltf",
+    "3d-model",
+    "compressor",
+    "optimizer",
+    "node.js",
+    "multilingual"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@gltf-transform/core": "^4.2.0",
+    "@gltf-transform/extensions": "^4.2.0",
+    "@gltf-transform/functions": "^4.2.0",
+    "chalk": "^4.1.2",
+    "draco3dgltf": "^1.5.7",
+    "glob": "^10.4.5",
+    "meshoptimizer": "^0.22.0",
+    "ora": "^5.4.1",
+    "readline-sync": "^1.4.10",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

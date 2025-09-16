@@ -1,0 +1,12 @@
+node_modules/
+npm-debug.log
+yarn-error.log
+.q-glb_converter_temp/
+.glb_converter_temp/
+.q-glb_compressor_temp/
+.q-glb_converter_settings.json
+*_optimized.glb
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
